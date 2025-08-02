@@ -23,7 +23,7 @@ export function RecipeCard({ recipe, onViewRecipe }: RecipeCardProps) {
     if (isLoaded) {
       setIsFav(isFavorite(recipe.id));
     }
-  }, [isLoaded, isFavorite, recipe.id, favorites]);
+  }, [isLoaded, isFavorite, recipe.id, isFav]);
   
   const { favorites } = useFavorites();
 
