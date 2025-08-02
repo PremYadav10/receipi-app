@@ -1,5 +1,5 @@
-# Firebase Studio
+# Culinary AI
 
-This is a NextJS starter in Firebase Studio.
+An AI-powered recipe discovery app that identifies user-input ingredients and generates recipe suggestions.
 
-To get started, take a look at src/app/page.tsx.
+This is a [Next.js](https://nextjs.org/) project bootstrapped with [`create-next-app`](https://github.com/vercel/next.js/tree/canary/packages/create-next-app) and developed in Firebase Studio.
